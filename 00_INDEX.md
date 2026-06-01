@@ -1,0 +1,94 @@
+# 个人 LLM Wiki 知识库
+
+## 这套库用来做什么
+
+把公众号、X、网页、AI 对话、会议材料、读书学习内容，沉淀成可追溯、可复用、可让 AI 继续加工的本地 Markdown 知识库。
+
+核心原则：
+
+- `10_RAW` 保存原始事实和来源。
+- `20_WIKI` 保存整理后的知识和判断。
+- `40_PROMPTS` 保存可复用的提示词和处理流程。
+- Git 记录每次知识变化。
+- Obsidian 负责阅读、搜索、双链和图谱。
+
+## 日常入口
+
+### 1. 收进 INBOX
+
+把内容发给 Codex 时，用这段话：
+
+```text
+收进个人知识库 INBOX：
+
+来源：公众号 / X / 网页 / AI对话 / 会议 / 其他
+链接：
+标题：
+作者/账号：
+我为什么存它：
+关键词：
+正文/摘录/截图：
+```
+
+Codex 会生成采集卡，放入：
+
+```text
+01_INBOX/YYYY-MM-DD_来源_标题.md
+```
+
+### 2. 整理 INBOX
+
+需要整理时，对 Codex 说：
+
+```text
+整理个人知识库 INBOX：
+1. 原始内容归档到 RAW
+2. 可长期复用的知识沉淀到 WIKI
+3. 好用的提示词和处理方式放到 PROMPTS
+4. 更新 00_INDEX
+5. 告诉我哪些内容只保留 raw，不进入 wiki
+```
+
+### 3. 基于 WIKI 回答
+
+需要调用知识库时，对 Codex 说：
+
+```text
+基于我的个人知识库回答：
+问题：……
+优先查 20_WIKI，其次查 10_RAW。
+```
+
+## 目录导航
+
+- [[01_INBOX/README|01_INBOX 临时收集区]]
+- [[10_RAW/README|10_RAW 原始资料层]]
+- [[20_WIKI/README|20_WIKI 知识层]]
+- [[30_PROJECTS/README|30_PROJECTS 项目层]]
+- [[40_PROMPTS/README|40_PROMPTS Prompt 缓存]]
+- [[50_OUTPUTS/README|50_OUTPUTS 输出归档]]
+- [[90_SYSTEM/README|90_SYSTEM 系统规则]]
+
+## 当前示例
+
+- [[20_WIKI/concepts/LLM Wiki 不是 RAG|LLM Wiki 不是 RAG]]
+- [[40_PROMPTS/整理 INBOX 为 LLM Wiki|整理 INBOX 为 LLM Wiki]]
+
+## 最近整理记录
+
+| 日期 | 动作 | 说明 |
+| --- | --- | --- |
+| 2026-06-01 | 初始化 | 建立个人 LLM Wiki 第一版骨架 |
+
+## 每周固定检查
+
+每周对 Codex 说：
+
+```text
+执行个人知识库每周自检：
+1. 检查 01_INBOX 未处理内容
+2. 检查 RAW 是否缺来源
+3. 检查 WIKI 是否缺一句话结论
+4. 检查重复主题和孤立条目
+5. 给我一份下周整理建议
+```

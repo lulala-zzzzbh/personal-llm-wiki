@@ -1,0 +1,16 @@
+.DS_Store
+*.tmp
+*.log
+
+# Obsidian local UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# Local private-only material. Create these folders manually if needed.
+PRIVATE/
+90_SYSTEM/private/
+
+# Export/build artifacts
+*.zip
+*.bak
