@@ -11,13 +11,8 @@
 
 子目录：
 
-- `learning`：通用学习材料
-- `work`：工作相关材料
-- `web`：普通网页
-- `x`：X / Twitter 内容
-- `wechat`：公众号内容
-- `ai_chats`：AI 对话
-- `screenshots`：截图和截图说明
+- `learning`：通用学习材料，下面再按 `web`、`x`、`wechat`、`books`、`ai_chats`、`screenshots` 分类。
+- `work`：工作相关材料，下面再按 `meetings`、`docs`、`projects`、`ai_chats`、`screenshots`、`data_indexes` 分类。
 
 原则：
 

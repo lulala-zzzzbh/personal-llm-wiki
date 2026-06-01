@@ -1,5 +1,6 @@
 ---
 type: prompt
+domain:
 status: active
 created:
 updated:
@@ -27,4 +28,3 @@ tags: []
 
 
 ## 示例输出
-

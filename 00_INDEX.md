@@ -9,6 +9,7 @@
 - `10_RAW` 保存原始事实和来源。
 - `20_WIKI` 保存整理后的知识和判断。
 - `40_PROMPTS` 保存可复用的提示词和处理流程。
+- 学习和工作分开存储：先判断 `learning` / `work`，再判断来源类型。
 - Git 记录每次知识变化。
 - Obsidian 负责阅读、搜索、双链和图谱。
 
@@ -21,6 +22,7 @@
 ```text
 收进个人知识库 INBOX：
 
+领域：学习 / 工作 / 不确定
 来源：公众号 / X / 网页 / AI对话 / 会议 / 其他
 链接：
 标题：
@@ -33,8 +35,11 @@
 Codex 会生成采集卡，放入：
 
 ```text
-01_INBOX/YYYY-MM-DD_来源_标题.md
+01_INBOX/learning/YYYY-MM-DD_来源_标题.md
+01_INBOX/work/YYYY-MM-DD_来源_标题.md
 ```
+
+如果你没写领域，Codex 先判断；判断不稳时放入 `01_INBOX/uncertain`。
 
 ### 2. 整理 INBOX
 
@@ -71,13 +76,28 @@ Codex 会生成采集卡，放入：
 
 ## 当前示例
 
-- [[20_WIKI/concepts/LLM Wiki 不是 RAG|LLM Wiki 不是 RAG]]
-- [[40_PROMPTS/整理 INBOX 为 LLM Wiki|整理 INBOX 为 LLM Wiki]]
+- [[20_WIKI/learning/concepts/LLM Wiki 不是 RAG|LLM Wiki 不是 RAG]]
+- [[40_PROMPTS/general/整理 INBOX 为 LLM Wiki|整理 INBOX 为 LLM Wiki]]
+
+## 工作 / 学习分流
+
+| 类型 | INBOX | RAW | WIKI | PROJECTS | PROMPTS |
+| --- | --- | --- | --- | --- | --- |
+| 学习 | `01_INBOX/learning` | `10_RAW/learning` | `20_WIKI/learning` | `30_PROJECTS/learning` | `40_PROMPTS/learning` |
+| 工作 | `01_INBOX/work` | `10_RAW/work` | `20_WIKI/work` | `30_PROJECTS/work` | `40_PROMPTS/work` |
+| 不确定 | `01_INBOX/uncertain` | 整理时再分 | 整理时再分 | 整理时再分 | 整理时再分 |
+
+判断规则：
+
+- 和天虹、灵智、客户、会议、项目、汇报、数据、业务方案有关，默认是工作。
+- 和通用方法、公众号学习、X 观点、书、课程、工具认知有关，默认是学习。
+- 同时有工作和学习价值时，原文进入工作区；脱敏后的方法论可再沉淀到学习区。
 
 ## 最近整理记录
 
 | 日期 | 动作 | 说明 |
 | --- | --- | --- |
+| 2026-06-01 | 分流升级 | 增加工作 / 学习分区规则 |
 | 2026-06-01 | 初始化 | 建立个人 LLM Wiki 第一版骨架 |
 
 ## 每周固定检查

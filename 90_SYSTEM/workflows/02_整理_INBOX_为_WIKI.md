@@ -14,13 +14,20 @@
 ## Codex 要做
 
 1. 阅读 `01_INBOX` 中 `status: unprocessed` 的采集卡。
-2. 按来源类型归档到 `10_RAW`。
-3. 判断是否值得进入 `20_WIKI`。
-4. 一篇 WIKI 只回答一个问题。
-5. 从多条 RAW 合并共同观点时，保留来源列表。
-6. 可复用的处理方法写入 `40_PROMPTS`。
-7. 更新 `00_INDEX.md` 的最近整理记录和主题导航。
-8. 输出整理报告。
+2. 先按领域归档：学习进 `10_RAW/learning`，工作进 `10_RAW/work`。
+3. 再按来源类型或主题放入二级目录。
+4. 判断是否值得进入 `20_WIKI/learning` 或 `20_WIKI/work`。
+5. 一篇 WIKI 只回答一个问题。
+6. 从多条 RAW 合并共同观点时，保留来源列表。
+7. 可复用的处理方法写入 `40_PROMPTS/learning`、`40_PROMPTS/work` 或 `40_PROMPTS/general`。
+8. 更新 `00_INDEX.md` 的最近整理记录和主题导航。
+9. 输出整理报告。
+
+## 分流原则
+
+- 原文涉及工作敏感信息时，默认留在 `PRIVATE/work` 或 `10_RAW/work`，不要直接同步 GitHub。
+- 工作中提炼出的通用方法，可以另写脱敏版到 `20_WIKI/learning/methods`。
+- 学习材料被用于具体工作项目时，原文留 `10_RAW/learning`，项目引用放 `30_PROJECTS/work`。
 
 ## 不进入 WIKI 的情况
 

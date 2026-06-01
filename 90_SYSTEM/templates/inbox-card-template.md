@@ -1,5 +1,6 @@
 ---
 type: inbox
+domain:
 source_type:
 source_url:
 author:
@@ -25,3 +26,4 @@ tags: []
 - 是否归档到 RAW：
 - 是否值得生成 WIKI：
 - 是否可提炼 Prompt：
+- 建议存储领域：learning / work / uncertain

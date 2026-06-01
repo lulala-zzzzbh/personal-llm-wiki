@@ -18,9 +18,12 @@
 
 - `learning`：通用学习
 - `work`：工作判断
-- `methods`：方法论
-- `concepts`：概念解释
-- `people`：人物、作者、机构
+- `learning/concepts`：学习概念
+- `learning/methods`：学习方法
+- `learning/people`：学习中的人物、作者、机构
+- `work/concepts`：工作概念和业务判断
+- `work/methods`：工作方法和项目打法
+- `work/people`：工作相关人物、组织、客户、合作方
 
 判断标准：
 
