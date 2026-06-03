@@ -20,8 +20,9 @@
 5. 一篇 WIKI 只回答一个问题。
 6. 从多条 RAW 合并共同观点时，保留来源列表。
 7. 可复用的处理方法写入 `40_PROMPTS/learning`、`40_PROMPTS/work` 或 `40_PROMPTS/general`。
-8. 更新 `00_INDEX.md` 的最近整理记录和主题导航。
-9. 输出整理报告。
+8. 更新原 INBOX 文件的 `status` 和 `processed_to`。
+9. 更新 `00_INDEX.md` 的最近整理记录和主题导航。
+10. 输出整理报告。
 
 ## 分流原则
 
@@ -35,6 +36,22 @@
 - 只有链接且没有可判断内容。
 - 内容重复，已有 WIKI 可覆盖。
 - 事实很碎，尚未形成稳定判断。
+
+## INBOX 状态回写
+
+整理后不要删除 INBOX 文件，除非用户明确要求清理。按实际产出回写：
+
+```yaml
+status: done
+processed_to: [raw, wiki, prompt]
+```
+
+如果只归档、不生成 WIKI：
+
+```yaml
+status: raw_only
+processed_to: [raw]
+```
 
 ## 整理报告格式
 

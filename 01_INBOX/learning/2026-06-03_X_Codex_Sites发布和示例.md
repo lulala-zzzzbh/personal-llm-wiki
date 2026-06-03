@@ -7,7 +7,8 @@ official_source: https://openai.com/index/codex-for-every-role-tool-workflow/
 author: Min Choi / @minchoi
 published_at: 2026-06-03 10:11 Asia/Shanghai
 captured_at: 2026-06-03 16:47 Asia/Shanghai
-status: processed
+status: done
+processed_to: [raw, wiki]
 content_status: summarized_from_remote_video_and_official_source
 tags: [Codex, Codex-Sites, OpenAI, AI工作流, 可分享应用]
 ---

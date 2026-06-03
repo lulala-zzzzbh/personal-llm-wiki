@@ -42,6 +42,18 @@ work/YYYY-MM-DD_来源_标题.md
 处理状态：
 
 - `status: unprocessed`：还没整理
-- `status: archived`：已归档到 RAW
-- `status: compiled`：已生成 WIKI
+- `status: done`：本轮整理完成
+- `status: raw_only`：只归档到 RAW，不进入 WIKI
 - `status: discarded`：只保留记录，不进入知识层
+
+处理结果用 `processed_to` 记录：
+
+```yaml
+processed_to: [raw, wiki, prompt]
+```
+
+常见组合：
+
+- `[raw]`：只做原始归档
+- `[raw, wiki]`：已归档并生成知识条目
+- `[raw, wiki, prompt]`：已归档、生成知识条目，并提炼可复用 Prompt

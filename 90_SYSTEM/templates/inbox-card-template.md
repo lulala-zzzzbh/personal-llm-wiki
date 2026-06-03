@@ -6,6 +6,7 @@ source_url:
 author:
 captured_at:
 status: unprocessed
+processed_to: []
 content_status:
 tags: []
 ---

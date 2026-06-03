@@ -23,7 +23,23 @@
 4. 如果只有链接，标记 `content_status: link_only`。
 5. 如果有正文或摘录，标记 `content_status: excerpted`。
 6. 如果有全文，标记 `content_status: full_text`。
-7. 不急着生成 WIKI，除非你明确要求。
+7. 新采集卡默认 `status: unprocessed`，`processed_to: []`。
+8. 不急着生成 WIKI，除非你明确要求。
+
+## 状态字段
+
+`status` 只表示当前处理状态：
+
+- `unprocessed`：刚收进来，还没整理。
+- `done`：本轮整理完成。
+- `raw_only`：只归档到 RAW，不进入 WIKI。
+- `discarded`：只保留记录，不进入知识层。
+
+`processed_to` 表示已经产出了什么：
+
+- `[raw]`：已归档到 RAW。
+- `[raw, wiki]`：已归档并生成 WIKI。
+- `[raw, wiki, prompt]`：已归档、生成 WIKI，并提炼 Prompt。
 
 ## 工作 / 学习判断
 

@@ -77,9 +77,15 @@ Codex 会生成采集卡，放入：
 ## 当前示例
 
 - [[20_WIKI/learning/concepts/LLM Wiki 不是 RAG|LLM Wiki 不是 RAG]]
+- [[20_WIKI/learning/concepts/AI Agent工具地图|AI Agent 工具地图]]
 - [[20_WIKI/learning/concepts/Codex Sites|Codex Sites]]
+- [[20_WIKI/learning/methods/Codex使用方法总览|Codex 使用方法总览]]
 - [[20_WIKI/learning/methods/Codex日常高频场景清单|Codex 日常高频场景清单]]
+- [[20_WIKI/learning/methods/把一本书转成AI Skill的方法|把一本书转成 AI Skill 的方法]]
+- [[20_WIKI/work/concepts/天虹AI零售判断总览|天虹 AI 零售判断总览]]
+- [[40_PROMPTS/learning/把书转成AI Skill|把书转成 AI Skill]]
 - [[40_PROMPTS/general/整理 INBOX 为 LLM Wiki|整理 INBOX 为 LLM Wiki]]
+- [[50_OUTPUTS/learning/2026-06-03_个人知识库自检报告|2026-06-03 个人知识库自检报告]]
 
 ## 工作 / 学习分流
 
@@ -99,6 +105,7 @@ Codex 会生成采集卡，放入：
 
 | 日期 | 动作 | 说明 |
 | --- | --- | --- |
+| 2026-06-03 | 知识库自检修复 | 更新 README、GitHub 说明、INBOX 状态规则，补齐 AI Skill 条目和主题索引 |
 | 2026-06-03 | 收录 X 内容 | 沉淀“Codex Sites 发布和示例”到学习区 |
 | 2026-06-03 | 收录 X 内容 | 沉淀“Codex 最常用 10 个日常场景”到学习区 |
 | 2026-06-01 | 分流升级 | 增加工作 / 学习分区规则 |
