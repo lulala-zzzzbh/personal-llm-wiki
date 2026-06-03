@@ -77,6 +77,7 @@ Codex 会生成采集卡，放入：
 ## 当前示例
 
 - [[20_WIKI/learning/concepts/LLM Wiki 不是 RAG|LLM Wiki 不是 RAG]]
+- [[20_WIKI/learning/methods/Codex日常高频场景清单|Codex 日常高频场景清单]]
 - [[40_PROMPTS/general/整理 INBOX 为 LLM Wiki|整理 INBOX 为 LLM Wiki]]
 
 ## 工作 / 学习分流
@@ -97,6 +98,7 @@ Codex 会生成采集卡，放入：
 
 | 日期 | 动作 | 说明 |
 | --- | --- | --- |
+| 2026-06-03 | 收录 X 内容 | 沉淀“Codex 最常用 10 个日常场景”到学习区 |
 | 2026-06-01 | 分流升级 | 增加工作 / 学习分区规则 |
 | 2026-06-01 | 初始化 | 建立个人 LLM Wiki 第一版骨架 |
 
