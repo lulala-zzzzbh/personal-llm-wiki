@@ -14,3 +14,20 @@ PRIVATE/
 # Export/build artifacts
 *.zip
 *.bak
+
+# Local scratch & internal work subtrees (prevent accidental GitHub staging; keep .gitkeep skeletons)
+.codex_tmp/
+01_INBOX/work/*
+!01_INBOX/work/.gitkeep
+10_RAW/work/**
+!10_RAW/work/**/
+!10_RAW/work/**/.gitkeep
+20_WIKI/work/**
+!20_WIKI/work/**/
+!20_WIKI/work/**/.gitkeep
+30_PROJECTS/work/*
+!30_PROJECTS/work/.gitkeep
+40_PROMPTS/work/*
+!40_PROMPTS/work/.gitkeep
+50_OUTPUTS/work/*
+!50_OUTPUTS/work/.gitkeep
